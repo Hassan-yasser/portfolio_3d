@@ -1,33 +1,49 @@
 .cursor-main {
-  --size: 0px;
   position: fixed;
-  top: calc(var(--size) / -2);
-  left: calc(var(--size) / -2);
-  width: var(--size);
-  height: var(--size);
-  border-radius: 50px;
+  top: 0;
+  left: 0;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--accentColor);
   pointer-events: none;
-  z-index: 99;
-  background-color: #e6c3ff;
-  box-shadow: 0px 0px 30px 0px rgb(175, 131, 255);
+  z-index: 100000;
+  transform: translate(-50%, -50%);
   mix-blend-mode: difference;
-  transition: top 0.3s ease-out, left 0.3s ease-out, width 0.3s ease-out,
-    height 0.3s ease-out;
+  transition: width 0.25s ease, height 0.25s ease, background-color 0.25s ease,
+    border-radius 0.25s ease, opacity 0.25s ease;
+  box-shadow: 0 0 15px var(--accentGlow);
 }
-.cursor-icons {
-  top: 10px;
-  left: 10px;
-  height: calc(var(--cursorH) - 20px);
-  transition: all 0.5s ease-out, height 0.5s ease-in-out;
+
+.cursor-main::before {
+  content: "";
+  position: absolute;
+  inset: -10px;
+  border-radius: 50%;
+  border: 1px solid rgba(62, 197, 255, 0.5);
+  opacity: 0;
+  transition: opacity 0.25s ease;
 }
+
 .cursor-disable {
-  --size: 0px;
+  width: 32px;
+  height: 32px;
+  background: rgba(62, 197, 255, 0.15);
+  border: 1px solid var(--accentColor);
+  mix-blend-mode: normal;
 }
-@media only screen and (min-width: 600px) {
-  .cursor-main {
-    --size: 50px;
-  }
-  .cursor-disable {
-    --size: 0px;
-  }
+
+.cursor-icons {
+  width: 44px;
+  height: var(--cursorH, 44px);
+  border-radius: 12px;
+  background: rgba(62, 197, 255, 0.1);
+  border: 1px solid var(--accentColor);
+  mix-blend-mode: normal;
+  transform: none;
+  box-shadow: 0 0 24px var(--accentGlowSoft);
+}
+
+@media (hover: none), (max-width: 768px) {
+  .cursor-main { display: none; }
 }

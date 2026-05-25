@@ -1,65 +1,59 @@
-# My Portfolio Website - Overview 🚀
+# Hassan Alhossiny — Portfolio
 
-This repository contains the open-source version of my personal portfolio website.  
-Feel free to explore the code and use it for learning and inspiration.
+A premium, cinematic personal portfolio for **Hassan Alhossiny**, Full Stack Developer specialised in Next.js, React, TypeScript, Node.js, Laravel, Odoo customisation, AI integrations and SaaS platforms.
 
----
-
-## ⚠️ Usage Notice
-
-This project is shared for learning purposes only.
-
-Please do NOT:
-- Clone or replicate the full website or design
-- Repost it with minor content changes
-- Use this project for commercial/client work
-- Create tutorials or content using this exact project
-
-If you use parts of the code, you must provide proper credit linking back to the original repository.
-
-Build your own version — don’t just copy.
-
-— Moncy Yohannan
+Built as an Awwwards-level experience with smooth GSAP scroll, custom WebGL hero scene, magnetic interactions and a dark futuristic identity in electric blue.
 
 ---
 
-## 🛠️ Instructions
+## Tech Stack
 
-I have modified the GSAP Club plugins using trial versions.  
-⚠️ Note: Trial plugins cannot be used for production or hosting.
-
-For official GSAP Club plugins, refer here:  
-https://gsap.com/docs/v3/Installation/
-
----
-
-## ⚙️ Tech Stack
-
-React • TypeScript • GSAP • Three.js • WebGL • HTML • CSS • JavaScript
+- **Frontend** — React 18, TypeScript, Vite
+- **Animation** — GSAP, ScrollSmoother, ScrollTrigger, SplitText, Framer Motion
+- **3D / WebGL** — Three.js, React Three Fiber, Drei, Rapier physics
+- **Styling** — Modern CSS with custom design tokens, glassmorphism, glow effects
 
 ---
 
-## 🎨 Assets Usage
+## Features
 
-Some 3D assets included in this repository are free to use for learning purposes.
-
-However:
-
-- The original 3D avatar used on my live portfolio is NOT included in this repository
-- That avatar is a custom asset created over ~1 month
-- It is not open source and not available for reuse
-
-Any usage, extraction, or redistribution of that avatar from my live website is strictly prohibited.
-
----
-
-![Protfolio-Preview](https://github.com/user-attachments/assets/3c4557e7-6392-4928-b8a9-7b2476ef4edd)
+- Cinematic loader with staggered text reveal and smooth scroll handoff
+- Custom WebGL hero scene (electric-blue distorted icosahedron + particle field)
+- Magnetic buttons with elastic spring physics
+- Animated grid background, soft glow blobs, noise texture for premium feel
+- Horizontal-scroll projects showcase with hover previews and live links
+- Interactive Tech Stack 3D physics scene
+- Premium contact section with copy-to-clipboard and refined footer
+- Fully responsive, mobile-optimised, performance-tuned
 
 ---
 
-## 📄 License
+## Getting Started
 
-This project is licensed under the Personal Portfolio License (PPL) v1.0.
+```bash
+npm install
+npm run dev
+```
 
-See the LICENSE file for full details
+Then open [http://localhost:5173](http://localhost:5173).
 
+---
+
+## Build
+
+```bash
+npm run build
+npm run preview
+```
+
+---
+
+## Contact
+
+- Email — [hasan.yasser.alhossiny@gmail.com](mailto:hasan.yasser.alhossiny@gmail.com)
+- LinkedIn — [hassan-alhossiny](https://www.linkedin.com/in/hassan-alhossiny-580343408)
+- GitHub — [Hassan-yasser](https://github.com/Hassan-yasser)
+
+---
+
+> Designed and developed by Hassan Alhossiny.

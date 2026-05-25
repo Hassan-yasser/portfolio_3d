@@ -1,62 +1,47 @@
 import "./styles/Career.css";
+import { career } from "../data/content";
 
 const Career = () => {
   return (
-    <div className="career-section section-container">
-      <div className="career-container">
-        <h2>
-          My career <span>&</span>
-          <br /> experience
+    <section className="career-section section-container" id="career">
+      <div className="career-head">
+        <span className="eyebrow">Experience</span>
+        <h2 className="section-title title">
+          Companies <span className="accent">I&apos;ve worked with</span>
         </h2>
-        <div className="career-info">
-          <div className="career-timeline">
-            <div className="career-dot"></div>
-          </div>
-          <div className="career-info-box">
-            <div className="career-info-in">
-              <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
-              </div>
-              <h3>20XX</h3>
-            </div>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
-            </p>
-          </div>
-          <div className="career-info-box">
-            <div className="career-info-in">
-              <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
-              </div>
-              <h3>20XX</h3>
-            </div>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
-            </p>
-          </div>
-          <div className="career-info-box">
-            <div className="career-info-in">
-              <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
-              </div>
-              <h3>NOW</h3>
-            </div>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
-            </p>
-          </div>
-        </div>
       </div>
-    </div>
+
+      <div className="career-info">
+        <div className="career-timeline">
+          <div className="career-dot" />
+        </div>
+
+        {career.map((c, i) => (
+          <article className="career-info-box" key={i}>
+            <div className="career-info-in">
+              <div className="career-role">
+                <div className="career-role__top">
+                  <h4>{c.role}</h4>
+                  {c.status === "current" && (
+                    <span className="career-badge">
+                      <span className="career-badge__dot" />
+                      Currently here
+                    </span>
+                  )}
+                </div>
+                <h5>{c.company}</h5>
+              </div>
+            </div>
+            <p className="para career-desc">{c.description}</p>
+            <div className="career-tools">
+              {c.tools.map((t) => (
+                <span className="career-tool" key={t}>{t}</span>
+              ))}
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
   );
 };
 

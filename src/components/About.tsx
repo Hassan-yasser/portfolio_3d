@@ -1,17 +1,19 @@
 import "./styles/About.css";
+import { about } from "../data/content";
 
 const About = () => {
   return (
-    <div className="about-section" id="about">
+    <section className="about-section section-container" id="about">
       <div className="about-me">
-        <h3 className="title">About Me</h3>
-        <p className="para">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quis
-          dolores numquam iusto Ratione earum ducimus autem id iure pariatur
-          dolorum quae maiores.
-        </p>
+        <span className="eyebrow">{about.eyebrow}</span>
+        <h3 className="title about-headline">{about.headline}</h3>
+        <div className="about-body">
+          {about.body.map((p, i) => (
+            <p key={i} className="para about-para">{p}</p>
+          ))}
+        </div>
       </div>
-    </div>
+    </section>
   );
 };
 

@@ -1,0 +1,82 @@
+.magnetic-btn {
+  --btnH: 56px;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: var(--btnH);
+  padding: 0 28px;
+  border-radius: 100px;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  text-decoration: none;
+  border: none;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, color 0.3s ease;
+  will-change: transform;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.magnetic-btn__inner {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  z-index: 1;
+  pointer-events: none;
+}
+.magnetic-btn__inner svg {
+  transition: transform 0.4s ease;
+}
+.magnetic-btn:hover .magnetic-btn__inner svg {
+  transform: translateX(4px);
+}
+
+.magnetic-btn--primary {
+  background: linear-gradient(135deg, var(--accentColor) 0%, var(--accentColorDeep) 100%);
+  color: #03060d;
+  box-shadow: 0 12px 40px -10px var(--accentGlow), inset 0 0 0 1px rgba(255, 255, 255, 0.18);
+}
+.magnetic-btn--primary::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(120px 60px at 50% -20%, rgba(255, 255, 255, 0.55), transparent 70%);
+  opacity: 0.7;
+  z-index: 0;
+}
+.magnetic-btn--primary:hover {
+  box-shadow: 0 20px 50px -10px var(--accentGlow), inset 0 0 0 1px rgba(255, 255, 255, 0.3);
+  color: #03060d;
+}
+
+.magnetic-btn--ghost {
+  background: var(--glass);
+  color: #fff;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: inset 0 0 0 1px var(--lineStrong);
+}
+.magnetic-btn--ghost:hover {
+  background: var(--glassStrong);
+  box-shadow: inset 0 0 0 1px var(--accentColor), 0 0 30px -10px var(--accentGlow);
+  color: #fff;
+}
+
+@media (max-width: 700px) {
+  .magnetic-btn {
+    --btnH: 50px;
+    padding: 0 22px;
+    font-size: 13px;
+  }
+}
+@media (max-width: 400px) {
+  .magnetic-btn {
+    --btnH: 46px;
+    padding: 0 18px;
+    font-size: 12px;
+  }
+}

@@ -1,20 +1,25 @@
 .hover-link {
   position: relative;
-  display: flex;
-  text-wrap: nowrap;
+  display: inline-block;
   overflow: hidden;
+  height: 1.1em;
+  vertical-align: middle;
 }
-.hover-in {
+
+.hover-link .hover-in {
   position: relative;
-  transition: 0.3s;
+  display: inline-block;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
 }
-.hover-in div {
-  display: flex;
+
+.hover-link .hover-in > div {
   position: absolute;
-  top: 100%;
+  top: 110%;
   left: 0;
-}
-.hover-link:hover .hover-in {
-  transform: translateY(-100%);
   color: var(--accentColor);
+  white-space: nowrap;
+}
+
+.hover-link:hover .hover-in {
+  transform: translateY(-110%);
 }
