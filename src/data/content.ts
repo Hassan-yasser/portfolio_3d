@@ -97,7 +97,7 @@ export type Career = {
 
 export const career: Career[] = [
   {
-    company: "Code Solutions",
+    company: "Kod Solutions",
     role: "Senior Full-Stack Engineer",
     status: "current",
     description:
@@ -124,6 +124,13 @@ export const career: Career[] = [
     description:
       "Shipped multiple production web platforms, SaaS tools and corporate sites — modern Next.js + Laravel stacks, technical SEO instrumentation and animation-driven UX for high-traffic clients.",
     tools: ["Next.js", "React.js", "Laravel", "TypeScript", "MongoDB"],
+  },
+  {
+    company: "QuadA Technology",
+    role: "Full-Stack Engineer",
+    description:
+      "Engineered enterprise platforms for banking, insurance and fintech clients across MENA — bilingual Next.js + Laravel stacks, secure customer portals and production delivery for United Insurance, CAC International Bank and other high-traffic financial institutions.",
+    tools: ["Next.js", "Laravel", "PHP", "TypeScript", "MySQL"],
   },
 ];
 
@@ -167,7 +174,7 @@ export const projects: Project[] = [
     description:
       "Shipped the enterprise platform for an official Odoo Partner — bilingual CMS-driven workflows, Laravel-powered APIs and deep Odoo-backed operations integration.",
     stack: ["Next.js", "Laravel", "Odoo", "REST APIs"],
-    link: "https://www.auditstation.om",
+    link: "https://www.auditstation.org",
   },
   {
     id: "ether",
@@ -200,14 +207,34 @@ export const projects: Project[] = [
     link: "https://eram-sa.com",
   },
   {
-    id: "quicklist",
+    id: "uic",
     index: "07",
-    title: "QuickList",
-    category: "SaaS · Listings Platform",
+    title: "United Insurance",
+    category: "Insurance · Enterprise Platform",
     description:
-      "Built a SaaS listings platform — multi-role dashboards, advanced filtering, real-time updates via Laravel Echo, and edge-cached delivery for fast first-paint at scale.",
-    stack: ["Next.js", "Laravel", "Laravel Echo", "TypeScript", "Cloudflare"],
-    link: "https://quicklistweb.com",
+      "Engineered the digital platform for Yemen's leading insurance company — bilingual product catalogues across 12+ insurance lines, customer portals, media center, FAQs and an AI chatbot serving 40+ years of market-leading coverage.",
+    stack: ["Next.js", "Laravel", "TypeScript", "REST APIs", "MySQL"],
+    link: "https://uicyemen.com/en",
+  },
+  {
+    id: "wagadtoha",
+    index: "08",
+    title: "Wagadtoha",
+    category: "Directory · E-commerce Discovery",
+    description:
+      "Built Egypt's online shopping directory — searchable catalogues across 25+ categories, bilingual discovery UX, donation listings and a scalable platform indexing 1000+ online shops and services nationwide.",
+    stack: ["Next.js", "Laravel", "TypeScript", "MySQL", "Technical SEO"],
+    link: "https://wagadtoha.com",
+  },
+  {
+    id: "cacbank",
+    index: "09",
+    title: "CAC International Bank",
+    category: "Banking · Digital Finance",
+    description:
+      "Delivered the corporate web platform for Djibouti's largest bank — bilingual service catalogues, live exchange rates, digital banking portals and secure customer-facing workflows powering MyCAC, CACPay and CAC Wallet.",
+    stack: ["Next.js", "Laravel", "PHP", "REST APIs", "MySQL"],
+    link: "https://cacintbank.com/en",
   },
 ];
 
@@ -223,13 +250,11 @@ export const stack = {
   backend: [
     "PHP",
     "Laravel",
-    "Node.js",
     "REST APIs",
     "WebSockets",
-    "Laravel Echo",
   ],
-  data: ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Firestore"],
-  infra: ["Cloudflare", "Google Cloud", "Firebase", "Vercel", "Docker", "Linux"],
+  data: ["PostgreSQL", "MySQL", "Redis", "Firestore"],
+  infra: ["Cloudflare", "Google Cloud", "Firebase", "Vercel", "Docker", "AWS"],
   growth: [
     "Technical SEO",
     "Core Web Vitals",
@@ -246,15 +271,14 @@ export const stackList = [
   "TypeScript",
   "PHP",
   "Laravel",
-  "Laravel Echo",
   "WebSockets",
   "REST APIs",
   "Cloudflare",
+  "AWS",
   "Google Cloud",
   "Firebase",
   "PostgreSQL",
   "MySQL",
-  "MongoDB",
   "Redis",
   "Technical SEO",
   "Core Web Vitals",
