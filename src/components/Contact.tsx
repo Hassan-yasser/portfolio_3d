@@ -55,7 +55,7 @@ const Contact = () => {
         </h2>
         <p className="contact-headline__lead">
           Have a product, platform or system in mind? I&apos;m available for
-          full-stack engineering, AI integrations, SaaS builds and bespoke
+          full-stack engineering, SaaS builds, cloud deployment and bespoke
           enterprise work.
         </p>
 

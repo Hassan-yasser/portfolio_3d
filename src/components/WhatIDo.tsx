@@ -52,8 +52,8 @@ const WhatIDo = () => {
           What I <span className="accent">Build</span>
         </h2>
         <p className="services-lead para">
-          From architecture to production — large-scale SaaS, ERP and real-time
-          platforms engineered for performance, search visibility and scale.
+          From architecture to production — scalable web applications and SaaS
+          platforms engineered for performance, cloud delivery and search visibility.
         </p>
       </header>
 

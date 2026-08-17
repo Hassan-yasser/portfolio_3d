@@ -3,16 +3,16 @@ export const personal = {
   firstName: "HASSAN",
   lastName: "ALHOSSINY",
   initials: "HA",
-  role: "Senior Full-Stack Engineer",
-  taglineLine1: "Architecting",
+  role: "Full-Stack Engineer",
+  taglineLine1: "Building",
   taglineAccent: "High-Performance",
-  taglineLine3: "SaaS & ERP Platforms",
+  taglineLine3: "Web Applications",
   taglineBlurb:
-    "Next.js · Laravel · Real-time Systems · Cloudflare · GCP · Technical SEO",
+    "React.js · Next.js · Laravel · TypeScript · Tailwind · MySQL · AWS · Cloudflare · CI/CD · SEO",
   taglineRotators: [
+    "Web Applications",
     "SaaS Platforms",
-    "ERP Systems",
-    "Real-time Products",
+    "Cloud Infrastructure",
     "Scalable Architectures",
   ],
   email: "hasan.yasser.alhossiny@gmail.com",
@@ -22,16 +22,16 @@ export const personal = {
   github: "https://github.com/Hassan-yasser",
   linkedin: "https://www.linkedin.com/in/hassan-alhossiny-580343408",
   resume: "/Hassan-Alhossiny.pdf",
-  status: "Open for senior engineering engagements · 2026",
+  status: "Open for full-stack engineering engagements · 2026",
 } as const;
 
 export const about = {
   eyebrow: "About",
   headline:
-    "Senior Full-Stack Engineer architecting large-scale SaaS platforms, complex ERP systems, and high-performance web applications.",
+    "Full-Stack Engineer building scalable web applications, SaaS platforms and high-performance products end-to-end.",
   body: [
-    "I architect and ship production-grade products end-to-end — Next.js frontends tuned for SSR, ISR and App Router performance, Laravel + PHP backends with typed REST APIs, and real-time systems built on WebSockets, Laravel Echo and Firebase.",
-    "I obsess over Core Web Vitals, technical SEO, and clean architecture: shipping platforms that are fast on day one and stay fast as they scale — delivered on Cloudflare, Google Cloud and Firebase infrastructure.",
+    "I ship production-grade products across the stack — React.js and Next.js frontends with TypeScript and Tailwind, Laravel + PHP backends with REST APIs, and MySQL data layers designed for real-world traffic.",
+    "From CI/CD pipelines to cloud delivery on AWS and Cloudflare, I focus on clean architecture, technical SEO and performance — shipping platforms that are fast on day one and stay fast as they scale.",
   ],
 };
 
@@ -45,24 +45,24 @@ export type Service = {
 export const services: Service[] = [
   {
     id: "saas-architecture",
-    title: "Enterprise Architecture & SaaS Engineering",
+    title: "Web Application Architecture",
     description:
-      "Architect multi-tenant SaaS and ERP platforms from the schema up — domain-driven design, role-based access, billing, audit trails, and infrastructure that survives real customer load.",
+      "Architect scalable web and SaaS platforms from the schema up — clean domain models, role-based access, REST APIs, and infrastructure that survives real customer load.",
     tags: [
       "Multi-tenant",
       "RBAC",
-      "Domain-Driven",
-      "PostgreSQL",
+      "REST APIs",
       "MySQL",
-      "Stripe",
+      "PostgreSQL",
+      "TypeScript",
     ],
   },
   {
     id: "full-stack",
     title: "Full-Stack Product Development",
     description:
-      "Ship end-to-end products on Next.js + Laravel: SSR / ISR rendering, App Router optimization, typed REST APIs, battle-tested authentication, and clean delivery pipelines from concept to production.",
-    tags: ["Next.js", "React.js", "Laravel", "PHP", "REST APIs", "TypeScript"],
+      "Ship end-to-end products on Next.js + Laravel: React.js UI with Tailwind, typed REST APIs, battle-tested authentication, and CI/CD pipelines from concept to production.",
+    tags: ["Next.js", "React.js", "Laravel", "PHP", "Tailwind", "TypeScript"],
   },
   {
     id: "performance-seo",
@@ -80,10 +80,10 @@ export const services: Service[] = [
   },
   {
     id: "realtime-infra",
-    title: "Real-Time Systems & Cloud Infrastructure",
+    title: "Cloud Infrastructure & CI/CD",
     description:
-      "Real-time presence, sync and notifications via WebSockets, Laravel Echo and Firebase. DNS, security and edge caching on Cloudflare; hosting, data and serverless layers on Google Cloud and Firebase.",
-    tags: ["WebSockets", "Laravel Echo", "Firebase", "GCP", "Cloudflare", "Pusher"],
+      "Deploy and operate production workloads on AWS and Cloudflare — CI/CD pipelines, edge caching, DNS and security hardening, with monitoring and release automation built in.",
+    tags: ["AWS", "Cloudflare", "CI/CD", "Docker", "Linux", "Vercel"],
   },
 ];
 
@@ -98,25 +98,25 @@ export type Career = {
 export const career: Career[] = [
   {
     company: "Kod Solutions",
-    role: "Senior Full-Stack Engineer",
+    role: "Full-Stack Engineer",
     status: "current",
     description:
-      "Architect production-grade SaaS, ERP and corporate platforms — Next.js + Laravel stacks, typed REST APIs, real-time layers, Cloudflare-backed delivery and Core Web Vitals optimization for real-world client traffic.",
-    tools: ["Next.js", "Laravel", "PHP", "TypeScript", "Cloudflare", "MySQL"],
+      "Ship production-grade SaaS and corporate web platforms — Next.js + Laravel stacks, typed REST APIs, CI/CD delivery, Cloudflare-backed performance and technical SEO for real-world client traffic.",
+    tools: ["Next.js", "React.js", "Laravel", "TypeScript", "Cloudflare", "MySQL"],
   },
   {
     company: "LIMSS AI",
-    role: "Full-Stack & AI Platform Engineer",
+    role: "Full-Stack Engineer",
     description:
-      "Engineered an AI-powered SaaS platform end-to-end: multi-tenant architecture, model integration pipelines, real-time dashboards and a production-ready UX shipping to live users.",
-    tools: ["Next.js", "TypeScript", "Laravel", "AI / LLMs", "PostgreSQL"],
+      "Built a multi-tenant SaaS platform end-to-end — dashboards, data workflows, REST APIs and a production-ready UX shipping to live users on Next.js and Laravel.",
+    tools: ["Next.js", "TypeScript", "Laravel", "REST APIs", "PostgreSQL"],
   },
   {
     company: "Audit Station — Official Odoo Partner",
-    role: "Odoo & Full-Stack Engineer",
+    role: "Full-Stack Engineer",
     description:
-      "Engineered enterprise Odoo modules, financial dashboards and bilingual Next.js platforms — integrating Odoo, Laravel and external systems across audit, finance and operations workflows.",
-    tools: ["Odoo", "Python", "Laravel", "Next.js", "MySQL"],
+      "Engineered bilingual enterprise web platforms — financial dashboards, Laravel-powered APIs and Next.js frontends integrated across audit, finance and operations workflows.",
+    tools: ["Next.js", "Laravel", "PHP", "MySQL", "REST APIs"],
   },
   {
     company: "Doctor Code",
@@ -150,10 +150,10 @@ export const projects: Project[] = [
     id: "limss",
     index: "01",
     title: "LIMSS AI",
-    category: "AI Platform · Multi-tenant SaaS",
+    category: "SaaS · Multi-tenant Platform",
     description:
-      "Architected an AI-powered SaaS platform end-to-end — multi-tenant dashboards, model integration pipelines, real-time data workflows and a production UX shipping to live users.",
-    stack: ["Next.js", "TypeScript", "Laravel", "AI / LLMs", "PostgreSQL"],
+      "Built a multi-tenant SaaS platform end-to-end — dashboards, data workflows, REST APIs and a production UX shipping to live users on Next.js and Laravel.",
+    stack: ["Next.js", "TypeScript", "Laravel", "REST APIs", "PostgreSQL"],
     link: "https://limss.ai/en",
   },
   {
@@ -170,10 +170,10 @@ export const projects: Project[] = [
     id: "auditstation",
     index: "03",
     title: "Audit Station",
-    category: "Odoo Partner · Enterprise Platform",
+    category: "Enterprise · Bilingual Platform",
     description:
-      "Shipped the enterprise platform for an official Odoo Partner — bilingual CMS-driven workflows, Laravel-powered APIs and deep Odoo-backed operations integration.",
-    stack: ["Next.js", "Laravel", "Odoo", "REST APIs"],
+      "Shipped a bilingual enterprise platform — CMS-driven workflows, Laravel-powered REST APIs and a Next.js frontend integrated across audit, finance and operations.",
+    stack: ["Next.js", "Laravel", "REST APIs", "MySQL", "TypeScript"],
     link: "https://www.auditstation.org",
   },
   {
@@ -212,7 +212,7 @@ export const projects: Project[] = [
     title: "United Insurance",
     category: "Insurance · Enterprise Platform",
     description:
-      "Engineered the digital platform for Yemen's leading insurance company — bilingual product catalogues across 12+ insurance lines, customer portals, media center, FAQs and an AI chatbot serving 40+ years of market-leading coverage.",
+      "Engineered the digital platform for Yemen's leading insurance company — bilingual product catalogues across 12+ insurance lines, customer portals, media center and FAQs serving 40+ years of market-leading coverage.",
     stack: ["Next.js", "Laravel", "TypeScript", "REST APIs", "MySQL"],
     link: "https://uicyemen.com/en",
   },
@@ -251,10 +251,10 @@ export const stack = {
     "PHP",
     "Laravel",
     "REST APIs",
-    "WebSockets",
+    "Node.js",
   ],
-  data: ["PostgreSQL", "MySQL", "Redis", "Firestore"],
-  infra: ["Cloudflare", "Google Cloud", "Firebase", "Vercel", "Docker", "AWS"],
+  data: ["MySQL", "SQL", "PostgreSQL", "Redis"],
+  infra: ["AWS", "Cloudflare", "CI/CD", "Docker", "Linux", "Vercel"],
   growth: [
     "Technical SEO",
     "Core Web Vitals",
@@ -262,24 +262,22 @@ export const stack = {
     "Analytics",
     "Schema.org",
   ],
-  business: ["Multi-tenant SaaS", "ERP", "Odoo", "Stripe", "RBAC"],
+  business: ["Multi-tenant SaaS", "CI/CD", "AWS", "Cloudflare", "RBAC"],
 };
 
 export const stackList = [
   "Next.js",
   "React.js",
   "TypeScript",
+  "Tailwind",
   "PHP",
   "Laravel",
-  "WebSockets",
   "REST APIs",
-  "Cloudflare",
-  "AWS",
-  "Google Cloud",
-  "Firebase",
-  "PostgreSQL",
   "MySQL",
-  "Redis",
+  "SQL",
+  "AWS",
+  "Cloudflare",
+  "CI/CD",
   "Technical SEO",
   "Core Web Vitals",
   "Multi-tenant SaaS",

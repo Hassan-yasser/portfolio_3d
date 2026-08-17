@@ -80,10 +80,10 @@ const Loading = ({ percent }: { percent: number }) => {
         <div className="loading-marquee">
           <Marquee speed={70} gradient={false}>
             <span>Full Stack Developer</span>
-            <span>AI Integrations</span>
+            <span>CI/CD & Cloud</span>
             <span>SaaS Platforms</span>
             <span>Premium Web Experiences</span>
-            <span>Next.js · React · Node · Laravel · Odoo</span>
+            <span>Next.js · React · Laravel · TypeScript · AWS</span>
           </Marquee>
         </div>
 
